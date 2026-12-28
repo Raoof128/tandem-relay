@@ -1,0 +1,23 @@
+{
+  "node": "24.21.0",
+  "sqlite": "3.53.4",
+  "codex": {
+    "version": "0.180.0",
+    "status": "detected",
+    "identityVerified": false,
+    "wakeEnabled": false,
+    "queueHelp": true,
+    "appServerHelp": true
+  },
+  "claude": {
+    "version": "2.1.358",
+    "status": "detected",
+    "identityVerified": false,
+    "wakeEnabled": false,
+    "agentsHelp": true
+  },
+  "cleanupFailed": false,
+  "broker": "STATE_MISSING",
+  "live": "UNVERIFIED",
+  "reason": "Verified root, profile and lifecycle evidence required. No live exchange attempted."
+}

@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible problem with setup, delivery, recovery or documentation.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. For suspected vulnerabilities or disclosure of private messages, follow **SECURITY.md** in the repository root.
+
+        Use synthetic examples. Omit personal paths, IDs, credentials, transcripts, database files and raw logs. You can report a problem without repeating a live send.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did the problem occur?
+      options:
+        - Installation or skill discovery
+        - Automatic desktop pairing
+        - Interactive desktop pairing
+        - Open CLI conversations
+        - Saved conversations
+        - Fresh temporary sessions
+        - Offline demo or tests
+        - Documentation or another area
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions and environment
+      description: Include the Tandem Relay version or commit, operating system, Node.js version and relevant client versions.
+      placeholder: "Tandem Relay 0.5.0, macOS, Node.js 24.21.0, Codex 0.180.0, Claude Code 2.1.358"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the direction of delivery and whether each client was open. Use placeholders for real IDs.
+      placeholder: |
+        1. Pair two local test conversations in the same folder.
+        2. Send a synthetic question from Codex to Claude.
+        3. Check the delivery receipt.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened instead?
+      description: Include any error code, the last confirmed phase and whether the issue happens consistently. Remove private details.
+    validations:
+      required: true

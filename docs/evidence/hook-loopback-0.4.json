@@ -1,0 +1,103 @@
+{
+  "test": "Claude Code 2.1.358 local CLI with isolated profiles and synthetic loopback model provider",
+  "scope": "Controlled Stop hook test double. No real relay, provider requests, or desktop client.",
+  "skill": {
+    "stop_hook_active": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "hook_exit_codes": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "model_calls": 4,
+    "first_hook_to_next_model_call_ms": 13,
+    "automatic_wakes": 3,
+    "marker_counts": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "temporary_profile_hook": {
+    "stop_hook_active": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "hook_exit_codes": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "model_calls": 4,
+    "first_hook_to_next_model_call_ms": 13,
+    "automatic_wakes": 3,
+    "marker_counts": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "skill_with_one_ordinary_input_after_two_automatic_turns": {
+    "stop_hook_active": [
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    "hook_exit_codes": [
+      2,
+      2,
+      0,
+      2,
+      0
+    ],
+    "model_calls": 5,
+    "first_hook_to_next_model_call_ms": 1041,
+    "automatic_wakes": 3,
+    "marker_counts": [
+      0,
+      1,
+      2,
+      2,
+      3
+    ]
+  },
+  "skill_keep_stream_open_timeout_seconds_2147483": {
+    "stop_hook_active": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "hook_exit_codes": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "model_calls": 4,
+    "first_hook_to_next_model_call_ms": 246034,
+    "automatic_wakes": 3,
+    "marker_counts": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "rapid_wake_guard": {
+    "automatic_turns_before_native_hold": 8,
+    "notification_key": "stop-hook-block-cap"
+  }
+}

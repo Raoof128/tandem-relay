@@ -1,0 +1,1 @@
+{"stage":"complete","verified":true,"manualArms":1,"automaticRearms":2,"runs":[{"to":"claude","challenge":true,"returned":true,"acknowledged":true},{"to":"codex","challenge":true,"returned":true,"acknowledged":true}],"firstIdleMs":245432}

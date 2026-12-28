@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tandem Relay"
+  short_description: "Coordinate Codex and Claude Code handoffs"
+  default_prompt: "Use $tandem-relay to check whether I can send a question to Claude Code."

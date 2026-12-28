@@ -1,0 +1,7 @@
+[Tandem] Claude test conversation saved and closed
+[Tandem] Codex test conversation saved and closed
+[Tandem] Queued for claude and started detached delivery
+[Tandem] claude remembered earlier code and replied. Original session acknowledged.
+[Tandem] Queued for codex and started detached delivery
+[Tandem] codex remembered earlier code and replied. Original session acknowledged.
+{"verified":true,"mode":"saved sessions","background":true,"receipts":[{"to":"claude","history_matched":true,"challenge_matched":true,"acknowledged":true,"duplicate_suppressed":true},{"to":"codex","history_matched":true,"challenge_matched":true,"acknowledged":true,"duplicate_suppressed":true}]}

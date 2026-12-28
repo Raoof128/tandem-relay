@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an improvement to a Tandem Relay workflow.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use an invented example. Keep credentials, personal paths, account details, conversation IDs and real messages out of this public issue. Follow **SECURITY.md** for suspected vulnerabilities.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the clients, the current workflow and the step that gets in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would success look like?
+      description: Give one concrete example of the result you want to see.
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Permissions and failure cases
+      description: If relevant, describe what may be shared, when the relay should stop and how a user could revoke access.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you have considered
+      description: Mention any workarounds and their limitations.

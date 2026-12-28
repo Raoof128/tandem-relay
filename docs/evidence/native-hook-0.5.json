@@ -1,0 +1,106 @@
+{
+  "scope": "Claude Code CLI 2.1.358 on macOS with temp profile, simulated provider via loopback, stream-json, no tool access or live vendor calls. Probes check client behavior using isolated test hooks only.",
+  "wakes": [
+    {
+      "paddingCharacters": 0,
+      "includesMarkup": false,
+      "hookPromptPresentInModelInputs": [
+        true,
+        true,
+        true
+      ],
+      "matchingJSONRepliesAfterWhitespaceTrim": [
+        true,
+        true,
+        true
+      ],
+      "subsequentStopHookActive": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "paddingCharacters": 8150,
+      "includesMarkup": false,
+      "hookPromptPresentInModelInputs": [
+        true,
+        true,
+        true
+      ],
+      "matchingJSONRepliesAfterWhitespaceTrim": [
+        true,
+        true,
+        true
+      ],
+      "subsequentStopHookActive": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "paddingCharacters": 42000,
+      "includesMarkup": false,
+      "hookPromptPresentInModelInputs": [
+        true,
+        true,
+        true
+      ],
+      "matchingJSONRepliesAfterWhitespaceTrim": [
+        true,
+        true,
+        true
+      ],
+      "subsequentStopHookActive": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "paddingCharacters": 0,
+      "includesMarkup": true,
+      "hookPromptPresentInModelInputs": [
+        true,
+        true,
+        true
+      ],
+      "matchingJSONRepliesAfterWhitespaceTrim": [
+        true,
+        true,
+        true
+      ],
+      "subsequentStopHookActive": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "ordinaryTurnAfterResumeHasHook": false,
+  "skillReinvocationAfterResumeHasHook": true,
+  "userPromptExpansion": {
+    "matcher": "^tandem-relay$",
+    "userInvocationsAfterArm": 1,
+    "automaticTurns": 3,
+    "hookCount": 1,
+    "samePromptIDAsFollowingStop": true,
+    "additionalContextDelivered": true,
+    "fieldNames": [
+      "command_args",
+      "command_name",
+      "command_source",
+      "cwd",
+      "expansion_type",
+      "hook_event_name",
+      "permission_mode",
+      "prompt",
+      "prompt_id",
+      "session_id",
+      "transcript_path"
+    ],
+    "commandSource": "userSettings",
+    "expansionType": "slash_command"
+  }
+}

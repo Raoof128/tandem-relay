@@ -1,0 +1,33 @@
+{
+  "verified": false,
+  "mode": "paired desktop direct sends, first check",
+  "runs": [
+    {
+      "from": "codex",
+      "to": "claude",
+      "initiatedWith": "Codex desktop skill prompt via app connector",
+      "challengeMatched": true,
+      "verified": true,
+      "acknowledged": true,
+      "deliveryLegs": 2,
+      "elapsedSeconds": 48
+    },
+    {
+      "from": "claude",
+      "to": "codex",
+      "initiatedWith": "Claude Desktop Code tab slash command",
+      "challengeMatched": true,
+      "verified": false,
+      "acknowledged": false,
+      "deliveryLegs": 1,
+      "phase": "watching",
+      "ownerCheck": "CLAUDE_OWNER_MISSING"
+    }
+  ],
+  "unpaired": true,
+  "observations": {
+    "approvalClicks": 0,
+    "userInterventions": 0,
+    "claudePermissionMode": "Manual"
+  }
+}

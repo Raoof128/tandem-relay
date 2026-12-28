@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "mode": "paired desktop direct sends, independent successful runs across two pairings of the same test chats",
+  "runs": [
+    {
+      "from": "codex",
+      "to": "claude",
+      "initiatedWith": "Codex desktop skill prompt via app connector",
+      "challengeMatched": true,
+      "exactReturn": true,
+      "verified": true,
+      "acknowledged": true,
+      "deliveryLegs": 2,
+      "elapsedSeconds": 48
+    },
+    {
+      "from": "claude",
+      "to": "codex",
+      "initiatedWith": "Claude Desktop Code tab slash command",
+      "challengeMatched": true,
+      "exactReturn": true,
+      "verified": true,
+      "acknowledged": true,
+      "deliveryLegs": 2,
+      "elapsedSeconds": 79
+    }
+  ],
+  "watchActiveAfterReturn": true,
+  "unpaired": true,
+  "observations": {
+    "approvalClicks": 0,
+    "userInterventions": 0,
+    "claudePermissionMode": "Manual",
+    "earlierAttempts": "Initial Claude send lost its desktop owner before receipt. One subsequent send did not enter the queue. Final test used a fresh challenge after moving the owner check to the worker."
+  }
+}

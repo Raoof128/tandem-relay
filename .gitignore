@@ -1,0 +1,22 @@
+node_modules/
+dist/
+*.sqlite*
+*.sock
+*.key
+.DS_Store
+.env*
+*.zip
+*.zip.sha256
+*.tgz
+*.pem
+*.db
+*.db-*
+*.log
+*.pid
+coverage/
+.npmrc
+.verification
+.claude/
+.codex/
+# Local planning material and private source archives
+/Codex-Claude-MCP-Complete/

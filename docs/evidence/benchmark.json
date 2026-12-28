@@ -1,0 +1,19 @@
+{
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "24.21.0",
+  "sqlite": "3.53.4",
+  "samples": 1000,
+  "warmup": 50,
+  "committed_send": {
+    "p50_ms": 0.584,
+    "p95_ms": 0.921,
+    "p99_ms": 2.22
+  },
+  "empty_checkpoint": {
+    "p50_ms": 0.142,
+    "p95_ms": 0.173,
+    "p99_ms": 0.221
+  },
+  "native_dispatch": null
+}

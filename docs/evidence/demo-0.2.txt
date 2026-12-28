@@ -1,0 +1,5 @@
+Four simulated roots over MCP stdio. No vendor sessions or wake routes.
+Codex A → Claude B → Codex A · read, accepted, replied and completed
+Claude C → Codex D → Claude C · read, accepted, replied and completed
+4 mismatches rejected · 8 decoy reads denied
+2 messages recovered after restart · 0 pending after acknowledgement

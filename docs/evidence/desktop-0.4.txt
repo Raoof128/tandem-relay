@@ -1,0 +1,21 @@
+[Desktop] found enrolled desktop pair and active Claude watch
+[Desktop] codex question queued
+[Desktop] codex question running
+[Desktop] codex question notified
+[Desktop] codex question read
+[Desktop] codex reply queued
+[Desktop] codex reply watching
+[Desktop] codex reply notified
+[Desktop] codex reply read
+[Desktop] codex reply done
+[Desktop] verified answer, receipt and automatic rearm
+[Desktop] claude question queued
+[Desktop] claude question watching
+[Desktop] claude question notified
+[Desktop] claude question read
+[Desktop] claude reply queued
+[Desktop] claude reply running
+[Desktop] claude reply notified
+[Desktop] claude reply read
+[Desktop] claude reply done
+[Desktop] verified answer, receipt and automatic rearm

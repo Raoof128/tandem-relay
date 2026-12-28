@@ -1,0 +1,9 @@
+[Desktop] found enrolled desktop pair and active Claude watch
+[Desktop] claude question queued
+[Desktop] claude question watching
+[Desktop] claude question notified
+[Desktop] claude question read
+[Desktop] claude reply queued
+[Desktop] claude reply running
+[Desktop] claude reply notified
+[Desktop] claude reply cancelled

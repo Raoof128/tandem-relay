@@ -1,0 +1,191 @@
+
+> repo-relay-local@0.1.0 check
+> npm run format:check && npm run typecheck && npm test && npm run test:kit
+
+
+> repo-relay-local@0.1.0 format:check
+> prettier --check src tests scripts
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> repo-relay-local@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> repo-relay-local@0.1.0 test
+> node scripts/test.mjs
+
+✔ reopening a WAL store after a lost mock reply preserves the uncertainty barrier (55.018917ms)
+✔ a late arrival waiting behind a previous notice still gets a coalescing window (1.885542ms)
+✔ hints and mail share a transaction, generation and scan boundary (0.6035ms)
+✔ a burst coalesces for 250 ms and only a fresh, eligible proof can claim it (3.444792ms)
+✔ arrival and covering scan mid-dispatch retain only the new pending hint (1.032709ms)
+✔ unconfirmed attempt survives restart, reconnect and late completion (0.955917ms)
+✔ lost confirmation does not trigger a fallback or disappear on hold (5.866875ms)
+✔ a fresh owner or permission change before submission blocks the mock transport (0.56125ms)
+✔ a complete scan during final preflight prevents unnecessary dispatch (0.518959ms)
+✔ hourly quotas and cooldown survive reconnects, and a project pause spans mailboxes (1.777833ms)
+✔ a conversation may consume at most two automatic rounds until human review (0.799417ms)
+✔ a trusted checkpoint sees one fixed cue, never an acknowledgement or body (0.318625ms)
+✔ Codex preserves independent filters, cursors and loaded IDs on the same owner (6.868584ms)
+✔ Codex refuses incomplete pages, malformed cursors and cycles without trusting the first hit (2.843542ms)
+✔ Claude never uses a shell job, short ID, unrelated path or optional title as a session UUID (2.292917ms)
+✔ The inventory fails closed on an unknown shape, transport loss, moved root or escaped nested path (3.235291ms)
+✔ Loaded status never supersedes a missing account result, conflicting status or moved nested directory (2.591792ms)
+✔ stream is push-only, empty-argument, and emits active before notices, without replay (2.27325ms)
+✔ unknown clients, disabled beta, unbound connections and mixed principals are rejected (0.180834ms)
+✔ clear, revoked consent, lost ownership and response pause fence only their own stream (0.225708ms)
+✔ queue argv contains only an explicit local endpoint, exact UUID and static cue (1.224834ms)
+✔ mismatched owner, pending approval, replacement, remote, missing or default endpoint deny queue (0.21225ms)
+✔ absence of confirmation or warning on exit zero leaves queue submission uncertain (0.078208ms)
+✔ two processes submit 100 identical requests and race conflicting decisions across rebind and restart (1164.662459ms)
+✔ state is private, fresh and distinct by role; init never overwrites it (68.865084ms)
+✔ relative and oversized paths, Git checkouts and unsafe ancestors are rejected (2.145083ms)
+✔ keys, sidecars and locks must be private regular files with a single link (15.004875ms)
+✔ the adapter reads only its own key and credentials are excluded from JSON (13.778375ms)
+✔ exclusive lease blocks same and other processes until release, including after inspection (125.591125ms)
+✔ locked recovery refuses an active socket or a regular file and removes a verified orphan (91.671375ms)
+✔ verified backups include committed WAL records, stay private and never overwrite (56.945583ms)
+✔ damaged source fails closed, with no replacement (26.241167ms)
+✔ a backup cannot publish after its lock was handed over (32.033458ms)
+✔ duplicate names, pagination, hidden offline peer, exact selection and offline consent (71.876916ms)
+✔ new plausible candidate invalidates implicit handle (13.987625ms)
+✔ replacement must confirm current work before it can see pending mail (36.197833ms)
+✔ old pending join cannot take over after another replacement (15.543375ms)
+✔ missing schema component refuses open even with good SQLite integrity: DROP TRIGGER valid_reply (20.425667ms)
+✔ missing schema component refuses open even with good SQLite integrity: DROP VIEW eligible (26.676917ms)
+✔ missing schema component refuses open even with good SQLite integrity: DROP TABLE relay_hint_attempt (14.801834ms)
+✔ an empty pending scan during a sender hold cannot dismiss unread reminders (14.388208ms)
+✔ claim-only selection becomes stale when file lease expires during handle lifetime (76.206333ms)
+✔ other profile pairs cannot discover this project or invalidate its selections (62.314791ms)
+✔ redact the fingerprint after seven days and keep delivery expiry visible (25.597416ms)
+✔ human preview and interrupted scans neither fetch nor cover later arrivals (51.25575ms)
+✔ wait handles early replies, filters unrelated activity and excludes bare fetch events (88.499709ms)
+✔ revocation, cancellation and task changes tear down waiters (42.2505ms)
+✔ invalid wait consumes the permit, and other tools cannot use it (15.591208ms)
+✔ four independent MCP clients exchange mail through a private broker with wakes disabled (1212.614917ms)
+✔ worktree grants exclude clones and withdrawing a grant permanently quarantines its mail (1084.432542ms)
+✔ stock codex entry rejects unverified calls despite vendor metadata (124.286916ms)
+✔ stock claude entry rejects unverified calls despite vendor metadata (121.9495ms)
+✔ IPC routes 100 independent simultaneous requests with authenticated roles (97.874458ms)
+✔ wrong purpose, missing and malformed keys never invoke a handler (4.342417ms)
+✔ private directory and pinned socket are required even with valid keys (3.611667ms)
+✔ publication refuses an existing socket and checks again before disclosing a reply (6.490625ms)
+✔ stalled authentication has a fixed deadline (2.980625ms)
+✔ IPC protects payloads on the wire and old frames fail against fresh challenges (6.259667ms)
+✔ encoded byte limits apply in both directions and malformed frames fail closed (6.683042ms)
+✔ unexpected errors never expose their message or arbitrary error codes (7.412083ms)
+✔ cancelling a wait aborts the handler and does not poison the next request (3.2535ms)
+✔ broker shutdown fences active waits before returning control to the store owner (4.949083ms)
+✔ owned Codex channel always uses fixed tool output and empty input (1.375625ms)
+✔ owned Claude stream uses synthetic, verbatim non-interrupting input and no human origin (0.138375ms)
+✔ a working-to-idle race still requires explicit idle consent and current ownership (0.115042ms)
+✔ the broker and the MCP server share a closed input contract (8.604208ms)
+✔ character and byte limits differ, body is trimmed and peer instructions stay data (2.889167ms)
+✔ credential and control sequences cannot enter messages or declarations (0.967542ms)
+✔ the official TypeScript client validates the advertised result schema (277.168458ms)
+✔ MCP 2026 serves a closed catalogue and reads metadata on each call (180.651792ms)
+✔ MCP 2025 serves a closed catalogue and reads metadata on each call (205.104792ms)
+✔ unsupported protocol versions give enough information to retry safely (129.901583ms)
+✔ the stdio pipe closes on an over-budget unterminated frame without logging it (133.460791ms)
+✔ a full 8192-byte message survives both JSON encodings, overflow never reaches the handler (138.585792ms)
+✔ 20 full-width multi-byte paths round-trip even when the pipe splits a code point (118.847083ms)
+✔ bad JSON returns a sanitized protocol error and cancellation reaches the waiting broker call (112.103541ms)
+✔ playground keeps custom mail inside the exact simulated exchange (913.737ms)
+✔ one-use, purpose-limited reminders expose only the fixed hint and never a body (189.169375ms)
+✔ send budget persists with an advancing clock, a burst reaches every page (185.792292ms)
+✔ 100 directed commands each way across four same-title agents with no wrong deliveries (1005.598333ms)
+✔ administratively expired work stays distinguishable until complete tree purge (28.887667ms)
+✔ probe reports missing or relative paths without PATH lookup (2.522542ms)
+✔ probe distinguishes old versions without current flags (476.71525ms)
+✔ probe uses a fresh private home and reports help without granting identity (496.437666ms)
+✔ probe rejects noisy, failed and oversized output without leaking its text (685.100667ms)
+✔ App Server probe stops on malformed output or approval requests without reflecting data (227.603917ms)
+✔ broker child process exits immediately before COMMIT (95.716959ms)
+✔ broker child process exits immediately after COMMIT (92.696333ms)
+✔ SQLITE_FULL rolls back mail, audit and hint before retry (15.20075ms)
+✔ a snapshot restores the same mailbox without restoring old caller authority (16.935833ms)
+✔ active generation and one-time proof required even for reads (17.567667ms)
+✔ revoke, hold and pause block access and do not release quarantined mail (19.536292ms)
+✔ canonical cwd, clones, linked worktrees and submodules have distinct boundaries (727.545833ms)
+✔ Git overrides cannot redirect discovery; detached HEAD and branch changes fence access (261.165625ms)
+✔ an explicit directory grant cannot silently become a repository or new root (70.869959ms)
+✔ replacement of Git metadata at the same path invalidates a previous checkout (141.47425ms)
+✔ relative paths respect filesystem case and symlink parents for new files (112.685708ms)
+✔ worktree redirects and metadata symlinks cannot substitute a different checkout (128.264875ms)
+✔ a reftable switch must fence access even when the HEAD file is unchanged (99.305458ms)
+✔ official v2 client reads the closed catalogue and accepts a structured result (150.858584ms)
+✔ fetch, explicit acceptance and reply are independent and isolated (35.261584ms)
+✔ same key and task survive generation replacement, stale handles cannot create work (15.642459ms)
+✔ reassignment quarantines old replies and metadata for sender (12.218125ms)
+✔ reassignment quarantines old replies and metadata for recipient (12.594958ms)
+✔ delivery expires but accepted work can still finish and reply (14.720375ms)
+ℹ tests 105
+ℹ suites 0
+ℹ pass 105
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4133.956292
+
+> repo-relay-local@0.1.0 test:kit
+> node --test Codex-Claude-MCP-Complete/current/contract/*.test.mjs
+
+✔ original sender switched task (6.120083ms)
+✔ original receiver switched task (4.274875ms)
+✔ cross-worktree requires opt-in (3.314459ms)
+✔ old sender execution after replacement (3.69425ms)
+✔ retry after verified receiver rebind (4.099959ms)
+✔ uncertain hint survives rebinding (5.467708ms)
+✔ revoked recipient may not consume a hint (4.411375ms)
+✔ blank body is rejected (3.640833ms)
+✔ full discovery page needs byte-aware pagination (1.665917ms)
+✔ both cross-worktree endpoints require a continuing grant (4.238542ms)
+✔ old sender task cannot initiate new mail (3.633458ms)
+✔ changing TTL, kind or offline preference conflicts with the same key (4.72175ms)
+✔ offline deposit requires a fresh grant and both sides opting in (4.537667ms)
+✔ hold and revoke never become offline delivery (3.795708ms)
+✔ expired parent without acceptance cannot receive a reply (4.375875ms)
+✔ accepted work may finish once after delivery expiry without reopening the body (4.627916ms)
+✔ repeating a decision returns success without changing its timestamp (4.156292ms)
+✔ tombstone preserves child references and prevents restoration (4.11875ms)
+✔ scans for other folders, readers, revisions and unfinished pages cannot dismiss reminders (3.984083ms)
+✔ a receipt cannot change original routing fields (3.33175ms)
+✔ pending metadata is isolated during a recipient task change (3.530625ms)
+✔ 100 replays and 100 unique sends remain distinguishable (31.879917ms)
+✔ forced child exit before SQLite COMMIT preserves atomicity (41.587917ms)
+✔ forced child exit after SQLite COMMIT preserves atomicity (39.353792ms)
+✔ same title in two worktrees reaches exactly one recipient (6.248708ms)
+✔ a discovered foreign project never becomes a valid target (3.458792ms)
+✔ a changed task or generation invalidates a search result (3.999916ms)
+✔ a lease at its deadline is already stale (4.266167ms)
+✔ same key replays original result, changed request fails (3.552708ms)
+✔ a thrown error between insertion and scheduling leaves neither row (5.3625ms)
+✔ a persisted hint and a fetch both leave acknowledgement pending (5.806917ms)
+✔ reply derives original conversation and opposite peers (4.628791ms)
+✔ burst coalesces and a bounded scan leaves later arrivals for the next scan (5.134042ms)
+✔ expiry hides unacknowledged content even before cleanup (3.867875ms)
+✔ body limit counts bytes, including multi-byte text (4.289042ms)
+✔ after a database reopen, a stored message survives with its original identity (4.491958ms)
+✔ late arrival survives a scan of an earlier hint (5.339375ms)
+✔ old execution cannot read, acknowledge or consume a newer hint (4.69075ms)
+✔ deferral has a quiet folder and an explicit resolution (4.072084ms)
+✔ revocation blocks retrieval even with the old correct id (4.12825ms)
+✔ both directions filter worktrees and the unrelated clone (4.880084ms)
+✔ a hidden offline peer prevents implicit selection (4.259208ms)
+✔ a second-page match cannot become a first-page automatic send (3.489875ms)
+✔ partial discovery cannot establish uniqueness (3.2815ms)
+✔ four same-title sessions in one checkout receive and reply without crossing (7.896833ms)
+✔ an expired lease still counts when deciding ambiguity (3.688959ms)
+✔ directed 100 exchanges in both directions across four sessions (129.234875ms)
+✔ recipient reconnect alone preserves the parent task for replies (3.87125ms)
+ℹ tests 48
+ℹ suites 0
+ℹ pass 48
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 249.282667

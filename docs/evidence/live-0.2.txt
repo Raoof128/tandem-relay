@@ -1,0 +1,36 @@
+
+> tandem-relay@0.2.0 test:live
+> npm run build --silent && node dist/src/tandem.js verify
+
+[Tandem] codex to claude / fresh signed-in sessions
+[Tandem] Codex isolated root ready
+[Tandem] Claude restricted root ready
+[Tandem] codex relay_find verified
+[Tandem] codex relay_send verified
+[Tandem] claude relay_inbox verified
+[Tandem] claude relay_read verified
+[Tandem] claude relay_ack verified
+[Tandem] claude relay_reply verified
+[Tandem] claude relay_ack verified
+[Tandem] codex relay_inbox verified
+[Tandem] codex relay_read verified
+[Tandem] codex relay_ack verified
+[Tandem] codex relay_status verified
+[Tandem] broker records verified
+{"from":"codex","to":"claude","verified":true,"calls":{"codex":6,"claude":5},"original":"accepted/done","reply":"linked/read/seen","challenge":"matched"}
+[Tandem] claude to codex / fresh signed-in sessions
+[Tandem] Codex isolated root ready
+[Tandem] Claude restricted root ready
+[Tandem] claude relay_find verified
+[Tandem] claude relay_send verified
+[Tandem] codex relay_inbox verified
+[Tandem] codex relay_read verified
+[Tandem] codex relay_ack verified
+[Tandem] codex relay_reply verified
+[Tandem] codex relay_ack verified
+[Tandem] claude relay_inbox verified
+[Tandem] claude relay_read verified
+[Tandem] claude relay_ack verified
+[Tandem] claude relay_status verified
+[Tandem] broker records verified
+{"from":"claude","to":"codex","verified":true,"calls":{"codex":5,"claude":6},"original":"accepted/done","reply":"linked/read/seen","challenge":"matched"}

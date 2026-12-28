@@ -1,0 +1,26 @@
+[Tandem] start open Claude
+[Tandem] start open Codex
+[Tandem] bind exact open sessions
+[Tandem] arm Claude Stop hook
+[Tandem] claude question queued
+[Tandem] claude question watching
+[Tandem] claude question notified
+[Tandem] claude question read
+[Tandem] claude reply running
+[Tandem] claude reply notified
+[Tandem] Codex tandem_receive accepted
+[Tandem] claude reply read
+[Tandem] Codex tandem_ack accepted
+[Tandem] claude reply done
+[Tandem] arm Claude Stop hook
+[Tandem] codex question queued
+[Tandem] codex question running
+[Tandem] codex question notified
+[Tandem] Codex tandem_receive accepted
+[Tandem] codex question read
+[Tandem] Codex tandem_answer accepted
+[Tandem] codex reply watching
+[Tandem] codex reply notified
+[Tandem] codex reply read
+[Tandem] codex reply done
+[Tandem] complete

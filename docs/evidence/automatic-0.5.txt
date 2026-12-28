@@ -1,0 +1,14 @@
+[Desktop] paired existing desktop conversations
+[Desktop] found enrolled desktop pair and active Claude watch
+[Desktop] codex question running
+[Desktop] codex reply watching
+[Desktop] codex reply notified
+[Desktop] codex reply done
+[Desktop] verified answer, receipt and automatic rearm
+[Desktop] claude question watching
+[Desktop] claude question notified
+[Desktop] claude reply queued
+[Desktop] claude reply running
+[Desktop] claude reply done
+[Desktop] verified answer, receipt and automatic rearm
+[Desktop] unpaired both test conversations

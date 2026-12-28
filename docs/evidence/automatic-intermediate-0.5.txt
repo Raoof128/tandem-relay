@@ -1,0 +1,5 @@
+[Desktop] paired existing desktop conversations
+[Desktop] found enrolled desktop pair and active Claude watch
+[Desktop] codex question running
+[Desktop] codex question uncertain
+[Desktop] unpaired both test conversations

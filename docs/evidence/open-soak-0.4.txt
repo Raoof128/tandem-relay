@@ -1,0 +1,30 @@
+[Tandem] start open Claude
+[Tandem] start open Codex
+[Tandem] bind exact open sessions
+[Tandem] arm Claude Stop hook once
+[Tandem] leave both clients idle for 245 seconds
+[Tandem] claude question queued
+[Tandem] claude question watching
+[Tandem] claude question notified
+[Tandem] claude question read
+[Tandem] claude reply queued
+[Tandem] claude reply running
+[Tandem] claude reply notified
+[Tandem] Codex tandem_receive accepted
+[Tandem] claude reply read
+[Tandem] Codex tandem_ack accepted
+[Tandem] claude reply done
+[Tandem] verified automatic Claude rearm after claude delivery
+[Tandem] codex question queued
+[Tandem] codex question running
+[Tandem] codex question notified
+[Tandem] Codex tandem_receive accepted
+[Tandem] codex question read
+[Tandem] Codex tandem_answer accepted
+[Tandem] codex reply queued
+[Tandem] codex reply watching
+[Tandem] codex reply notified
+[Tandem] codex reply read
+[Tandem] codex reply done
+[Tandem] verified automatic Claude rearm after codex delivery
+[Tandem] complete
