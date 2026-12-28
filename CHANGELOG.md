@@ -2,11 +2,14 @@
 
 ## 0.5.0 · 28 December 2026
 
+[Published release](https://github.com/Raoof128/tandem-relay/releases/tag/v0.5.0) · [Verification and checksum](docs/evidence/README.md#release-verification)
+
 - Added [automatic desktop delivery](docs/automatic.md). Pair with `--automatic` to receive questions, return answers and acknowledge them without model-issued relay commands on the receiving turns.
 - Added Claude Code's direct `/tandem-relay send` command. The worker checks the enrolled Claude process before forwarding. Codex can address its paired Claude session with a single background send.
 - Added an explicit watch readiness result. An idle Claude hook can recover after sleep by checking the original owner and rotating its expired lease. A replacement or revoked watch takes precedence.
 - Matched Codex queue submissions to exact completed turns, including partial turns that briefly appear interrupted. Fast replies can wait for the initiating turn to finish. Interleaved messages and tool results cannot serve as receipts.
 - Verified both round trips on existing local desktop test conversations. The [test runner](scripts/test-automatic.mjs) checks fresh challenges, duplicate suppression, acknowledgments and rearming with no permission clicks. Existing interactive pairings retain their original behavior.
+- Published the source archive, SHA-256 manifest, operator and contributor guides, and security policy. Enabled private vulnerability reporting. The release passed all 202 implementation tests on both macOS and Ubuntu.
 
 ## 0.4.0 · 28 December 2026
 
