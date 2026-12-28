@@ -4,7 +4,7 @@ Tandem Relay connects two conversations under one trusted local operating system
 
 ## Report a vulnerability privately
 
-Use **Security → Report a vulnerability** in this GitHub repository if the option is available. If it is unavailable, open a public issue titled **Request for a private security contact** and leave out all technical details. Wait for a private channel before sharing the report.
+Use [Report a vulnerability](https://github.com/Raoof128/tandem-relay/security/advisories/new) in this repository’s Security tab. If it is unavailable, open a public issue titled **Request for a private security contact** and leave out all technical details. Wait for a private channel before sharing the report.
 
 Include the affected release or commit, operating system, Node and client versions, delivery mode, expected behavior and actual impact. Use a minimal example with invented messages and disposable test conversations. Describe the last confirmed delivery stage.
 

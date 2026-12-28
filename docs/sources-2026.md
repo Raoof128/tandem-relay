@@ -30,7 +30,7 @@ The original design bibliography contains 30 numbered groups. This review covers
 
 - The [reuse record](adr/001-reuse.md) links to the upstream source and licence comparisons. Secondary projects informed tests without supplying runtime code.
 - The broker uses standard primitives from [Node crypto](https://nodejs.org/download/release/v24.21.0/docs/api/crypto.html). Protocol review and role separation within one trusted OS account still require external review before any hostile multi-user deployment.
-- The [workflow](../.github/workflows/check.yml) pins [checkout v7.0.1](https://github.com/actions/checkout/releases/tag/v7.0.1) and [setup-node v7.1.0](https://github.com/actions/setup-node/releases/tag/v7.1.0) to full tag revisions. Hosted CI has not run. The local Docker socket was unavailable, so Linux remains an open check.
+- The [workflow](../.github/workflows/check.yml) pins [checkout v7.0.1](https://github.com/actions/checkout/releases/tag/v7.0.1) and [setup-node v7.1.0](https://github.com/actions/setup-node/releases/tag/v7.1.0) to full tag revisions. The [public CI history](https://github.com/Raoof128/tandem-relay/actions/workflows/check.yml) covers isolated tests on macOS and Linux. Signed-in desktop tests run separately on macOS.
 
 For complete reproduction steps and the exact boundary of each observation, see [host compatibility](compatibility.md), [attention](attention.md) and the [implementation guide](relay-v3.md).
 

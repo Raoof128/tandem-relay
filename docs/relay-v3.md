@@ -124,7 +124,7 @@ Treat body, task and path text as untrusted. Credential patterns and control fil
 | 6 · exchange | [Broker](../src/broker.ts), [demo](../tests/demo.ts) and [playground](../tests/playground.ts). Four simulated clients plus [two signed-in roots](../src/managed/exchange.ts), two directions, no native cues. |
 | 7 · Codex attention | [Queue preview](../src/adapters/codex.ts) and [durable attempts](../src/attention.ts). Simulated delivery only. |
 | 8 · Claude attention | [Stream model](../src/events.ts). No advertisement, subscription, polling, Monitor or replay in the executable. |
-| 9 · operations | [CLI](../src/cli.ts), backup and lock tests, [managed preview](../src/managed/preview.ts), [CI definition](../.github/workflows/check.yml). Personal [skill installer](../scripts/install-skills.mjs). Hosted CI remains open. |
+| 9 · operations | [CLI](../src/cli.ts), backup and lock tests, [managed preview](../src/managed/preview.ts), [CI definition](../.github/workflows/check.yml). Personal [skill installer](../scripts/install-skills.mjs). See the [current CI workflow](https://github.com/Raoof128/tandem-relay/actions/workflows/check.yml) for later builds. |
 
 ## 10. Setup, verification and rollback
 

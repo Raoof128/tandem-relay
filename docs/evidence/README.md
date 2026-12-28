@@ -4,6 +4,7 @@ The records here contain synthetic test data. A passing desktop run establishes 
 
 | Record | Scope |
 | --- | --- |
+| [First public CI run](https://github.com/Raoof128/tandem-relay/actions/runs/52201003310) | macOS and Ubuntu each passed 202 implementation tests, 254 link checks, 35 code examples and the offline demo. No provider accounts were used. |
 | [Automatic assertions](automatic-0.5.json) and [stage log](automatic-0.5.txt) | One automatic pairing, both directions, repeated keys, exact responses, acknowledgments, replacement listeners and cleanup. |
 | [Direct sends](automatic-direct-0.5.json) | A Codex skill request through the app connector and a Claude Desktop slash command. The tests used the same two histories across two pairings. |
 | [Initial direct run](automatic-direct-initial-0.5.json) | One verified result and one lost Claude owner. The [desktop report](../automatic.md#what-passed) describes the recovery and separate rerun. |

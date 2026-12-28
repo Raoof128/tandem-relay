@@ -28,7 +28,7 @@ The offline demos use separate simulated principals. They cannot turn a disabled
 
 ## Reproduce the baseline
 
-The workspace originally contained one ZIP, without a manifest, changelog or Git checkout. The original handoff reports a different Linux environment. Keep that evidence separate from this Mac’s results.
+The table below records the macOS client baseline. The [CI workflow](https://github.com/Raoof128/tandem-relay/actions/workflows/check.yml) exercises the isolated implementation on macOS and Linux without provider accounts. Linux desktop delivery remains untested.
 
 | Isolated command | Local result |
 | --- | --- |
